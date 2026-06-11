@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 350px;
+    background: rgba(255,255,255,0.95);
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    backdrop-filter: blur(10px);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+form {
+    margin: 2rem 0 1rem 0; 
+}
+
+form select,
+button,
+input {
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+
+form input {
+    border: 1px solid lightgrey;
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+}
+
+.dropdown {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.dropdown i {
+    font-size: 1.8rem;
+    color: #667eea;
+    transition: 0.3s;
+}
+
+.dropdown i:hover {
+    transform: rotate(180deg);
+}
+
+.select-container img {
+    width: 30px;
+}
+
+.select-container {
+    display: flex;
+    align-items: center;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    padding: 8px 12px;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.select-container:hover {
+    border-color: #667eea;
+}
+
+.select-container select {
+    font-size: 1rem;
+    width: auto;
+}
+
+select {
+    border: none;
+    font-size: 1rem;
+    background: transparent;
+    outline: none;
+    cursor: pointer;
+}
+
+.msg {
+    text-align: center;
+    margin: 1.5rem 0;
+    font-weight: 600;
+    color: #444;
+    background: #f1f3ff;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+form button {
+    height: 3rem;
+    background-color: rgb(170, 85, 85);
+    color: white; 
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
+.amount input {
+    width: 100%;
+    height: 50px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    padding-left: 15px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.amount input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 15px rgba(102,126,234,0.5);
+}
+
+button {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
